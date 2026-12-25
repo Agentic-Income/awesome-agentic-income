@@ -79,6 +79,30 @@ Companion catalogs are optional; the third-party projects above are this list's 
 - [awesome-music-agent-skills](https://github.com/frankxai/awesome-music-agent-skills) · [awesome-hermes-agent-skills](https://github.com/frankxai/awesome-hermes-agent-skills) · [awesome-gamification-agent-skills](https://github.com/frankxai/awesome-gamification-agent-skills) · [awesome-wealth-agent-skills](https://github.com/Agentic-Income/awesome-wealth-agent-skills)
 - [awesome-mind-agent-skills](https://github.com/frankxai/awesome-mind-agent-skills) · [awesome-cosmos-ai-agents](https://github.com/frankxai/awesome-cosmos-ai-agents) · [awesome-automation-agent-skills](https://github.com/frankxai/awesome-automation-agent-skills) · [awesome-payment-agent-skills](https://github.com/frankxai/awesome-payment-agent-skills) · [awesome-motion-design-agent-skills](https://github.com/frankxai/awesome-motion-design-agent-skills)
 
+## Which business model fits the evidence?
+
+Start with one buyer and one decision they already make. Write down what would make you abandon the idea before building the workflow.
+
+| Model | First useful deliverable | What to measure | Reason to stop |
+| --- | --- | --- | --- |
+| Affiliate publishing | A comparison of two tools on the same task, with failures and a disclosure | Settled commissions per article after reversals and retesting costs | The best recommendation changes when you hide the commission column |
+| Digital products | A worksheet that lets a reader repeat the test on their own project | Net receipts less support time, refunds and maintenance | Every buyer needs a private walkthrough to get a result |
+| Consulting | A paid review of the buyer’s own workflow | Delivery hours, rework and whether the buyer implements the decision | A different custom integration is required for every engagement at the quoted price |
+| Software | A repeatable check for a change that invalidates a prior decision | Repeat usage, false alarms and cost per completed check | Customers never rerun the check after the first report |
+
+**Worked example.** Suppose a comparison takes six hours at €50 per hour plus €60 in testing costs. At €30 contribution per sale after variable costs, it takes 12 settled sales to recover €360. A two-hour update raises that to 16. These are illustrative inputs. Replace them with recorded costs and keep projected sales separate from receipts.
+
+### Companion projects
+
+| Task | Where to start | Evidence to keep |
+| --- | --- | --- |
+| Check a partner program | [Affiliate Agent Skills](https://github.com/Agentic-Income/affiliate-agent-skills) | Current provider terms, date checked, eligible countries, exclusions and payout conditions. A catalog entry alone cannot establish approval. |
+| Build a comparison site | [Agentic Income Template](https://github.com/Agentic-Income/agentic-income-template) | Same task, versions, cost and results for each tool, including alternatives without a referral program |
+| Delegate a commercial task | [Agentic Income Skills](https://github.com/Agentic-Income/agentic-income-skills) | A sample input, expected output and named reviewer for claims or spending |
+| Investigate a market claim | [GenInvestor](https://github.com/Agentic-Income/GenInvestor) and [Investor Agent Skills](https://github.com/Agentic-Income/awesome-investor-agent-skills) | Original data, observation date and assumptions. Separate simulations from realized outcomes. |
+
+Market research has its own standard of evidence. A backtest cannot establish customer demand or recurring business income.
+
 ## Contribution standard
 
 Open a PR with a primary URL, one-sentence distinct value, current maintenance evidence, license posture, and relevant safety/deployment caveat. Do not submit affiliate links, private workflow exports, unverified claims, or a product pitch in place of a useful third-party resource.
