@@ -1,5 +1,9 @@
 # Awesome Agentic Income
 
+<p align="center">
+  <img src="assets/readme/hero.webp" width="100%" alt="Mini Frank ties a ribbon around a finished set of plans while two robots and a red lobster look on above the canals">
+</p>
+
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Stars](https://img.shields.io/github/stars/Agentic-Income/awesome-agentic-income?style=flat)](https://github.com/Agentic-Income/awesome-agentic-income) [![Last commit](https://img.shields.io/github/last-commit/Agentic-Income/awesome-agentic-income?style=flat)](https://github.com/Agentic-Income/awesome-agentic-income/commits/main)
 
 > Web-first infrastructure for building, measuring, and governing agent-assisted products—without income promises or affiliate funnels.
