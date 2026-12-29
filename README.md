@@ -1,5 +1,9 @@
 # Awesome Agentic Income
 
+<p align="center">
+  <img src="assets/readme/hero.webp" width="100%" alt="Mini Frank ties a ribbon around a finished set of plans while two robots and a red lobster look on above the canals">
+</p>
+
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Stars](https://img.shields.io/github/stars/Agentic-Income/awesome-agentic-income?style=flat)](https://github.com/Agentic-Income/awesome-agentic-income) [![Last commit](https://img.shields.io/github/last-commit/Agentic-Income/awesome-agentic-income?style=flat)](https://github.com/Agentic-Income/awesome-agentic-income/commits/main)
 
 > Web-first infrastructure for building, measuring, and governing agent-assisted products—without income promises or affiliate funnels.
@@ -98,3 +102,5 @@ Maintained as independent, web-first curation by FrankX. Last research pulse: **
 [![Built on SIP](https://img.shields.io/badge/Built%20on-SIP-blue.svg)](https://github.com/frankxai/Starlight-Intelligence-System)
 
 **Built on SIP** — this repo composes the [Starlight Intelligence Protocol](https://github.com/frankxai/Starlight-Intelligence-System) (substrate for memory, attestation, and sovereignty). Attribution per the SIP sovereignty clause; vertical canon declined.
+
+The character artwork in this README is not covered by the repository license. See the [artwork notice](assets/readme/NOTICE.md).

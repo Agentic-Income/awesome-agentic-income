@@ -1,0 +1,23 @@
+{
+  "$schema": "https://frankx.ai/schemas/vis-provenance-sidecar.schema.json",
+  "asset_id": "awesome-agentic-income-readme-hero",
+  "image_path": "assets/readme/hero.webp",
+  "source_method": "crop-of-existing-generated-image",
+  "provider": "OpenAI",
+  "model": "ChatGPT image generation (exact model not recorded in the export)",
+  "prompt": null,
+  "prompt_note": "Not recovered. The image comes from the owner's ChatGPT export of 2026-11-28.",
+  "source_sha256": "f20a68f2d32883b2a071c876ad8fa2c4c3ae8ed96b408ef325ec0feae58bb0ba",
+  "sha256": "dbd24a4af4501c5b56ed6e3817df7d2869c5dff8016fc456653417e3da94c93a",
+  "alt": "Mini Frank ties a ribbon around a finished set of plans while two robots and a red lobster look on above the canals",
+  "viewport": {
+    "width": 1600,
+    "height": 720
+  },
+  "rights_status": "generated-owned",
+  "rights": "All rights reserved, Frank Riemer. Not covered by the repository license. See assets/readme/NOTICE.md",
+  "agent": {
+    "coding_agent": "claude-code"
+  },
+  "timestamp": "2026-12-29T00:00:00Z"
+}
